@@ -9,7 +9,7 @@ mkdir build
 cd build
 export ts=$(date +%s)
 cmake -DBUILD_PYTHON=True -DBUILD_TEST=True \
-    -DCMAKE_INSTALL_PREFIX=/home/user/pytorch/install \
+    -DCMAKE_INSTALL_PREFIX=/home/user/pytorch_dup/install \
     -DCMAKE_PREFIX_PATH=/home/user/anaconda3/lib/python3.13/site-packages:/home/user/anaconda3/envs/torch-dev \
     -DPython_EXECUTABLE=/home/user/anaconda3/bin/python3.13 \
     -DPython_NumPy_INCLUDE_DIR=/home/user/anaconda3/lib/python3.13/site-packages/numpy/_core/include \

@@ -189,22 +189,22 @@ docs/source/scripts/lr_scheduler_images/
 ## General
 
 # Compiled Object files
-*.slo
-*.lo
-*.o
-*.cuo
-*.obj
+# *.slo
+# *.lo
+# *.o
+# *.cuo
+# *.obj
 
 # Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# *.so
+# *.dylib
+# *.dll
 
 # Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
+# *.lai
+# *.la
+# *.a
+# *.lib
 
 # Compiled protocol buffers
 # *.pb.h
@@ -391,3 +391,7 @@ android/pytorch_android_torchvision/.cxx
 
 # Claude Code local configuration
 CLAUDE.local.md
+
+**/compiler_depend.internal
+**/compiler_depend.make
+**/libdnnl.a

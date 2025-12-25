@@ -1,8 +1,8 @@
 file(REMOVE_RECURSE
   "../../lib/libfbgemm.a"
   "../../lib/libfbgemm.pdb"
-  "CMakeFiles/fbgemm.dir/__/__/gen_placeholder_imSpVb.cc.o"
-  "CMakeFiles/fbgemm.dir/__/__/gen_placeholder_imSpVb.cc.o.d"
+  "CMakeFiles/fbgemm.dir/__/__/gen_placeholder_gkPJVE.cc.o"
+  "CMakeFiles/fbgemm.dir/__/__/gen_placeholder_gkPJVE.cc.o.d"
 )
 
 # Per-language clean rules from dependency scanning.
