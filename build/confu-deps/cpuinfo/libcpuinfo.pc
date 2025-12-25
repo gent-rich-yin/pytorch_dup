@@ -1,0 +1,12 @@
+prefix=/home/user/pytorch/install
+exec_prefix=/home/user/pytorch/install
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libcpuinfo
+Description: Library to detect essential performance optimization information about host CPU.
+Version: 
+URL: 
+Libs: -L${libdir} -lcpuinfo
+Cflags: -I${includedir}
+

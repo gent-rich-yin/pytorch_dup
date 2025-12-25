@@ -8,6 +8,7 @@
 
 ## PyTorch
 
+# install/
 .coverage
 coverage.xml
 .dmypy.json
@@ -30,9 +31,9 @@ coverage.xml
 */**/**/**/*.pyc
 */**/**/**/**/*.pyc
 aten/build/
-aten/src/ATen/Config.h
-aten/src/ATen/cuda/CUDAConfig.h
-aten/src/ATen/hip/HIPConfig.h
+# aten/src/ATen/Config.h
+# aten/src/ATen/cuda/CUDAConfig.h
+# aten/src/ATen/hip/HIPConfig.h
 benchmarks/.data
 caffe2/cpp_test/
 dist/
@@ -67,7 +68,7 @@ test/htmlcov
 test/cpp_extensions/**/install
 test/kernel.errors.txt
 third_party/build/
-third_party/nccl/
+# third_party/nccl
 tools/coverage_plugins_package/pip-wheel-metadata/
 tools/shared/_utils_internal.py
 tools/fast_nvcc/wrap_nvcc.sh
@@ -87,14 +88,14 @@ torch_compile_debug/
 # Listed manually because some files in this directory are not generated
 torch/testing/_internal/generated/annotated_fn_args.py
 torch/testing/_internal/data/*.pt
-torch/csrc/api/include/torch/version.h
-torch/csrc/cudnn/cuDNN.cpp
+# torch/csrc/api/include/torch/version.h
+# torch/csrc/cudnn/cuDNN.cpp
 torch/csrc/generated
 torch/csrc/generic/TensorMethods.cpp
 torch/csrc/inductor/aoti_torch/generated/*.cpp
 torch/csrc/inductor/aoti_torch/generated/extend/*
 torch/csrc/jit/generated/*
-torch/csrc/jit/fuser/config.h
+# torch/csrc/jit/fuser/config.h
 torch/csrc/nn/THCUNN.cpp
 torch/csrc/nn/THCUNN.cwrap
 torch/bin/
@@ -125,7 +126,7 @@ torch/share/
 torch/test/
 torch/utils/benchmark/utils/valgrind_wrapper/callgrind.h
 torch/utils/benchmark/utils/valgrind_wrapper/valgrind.h
-torch/version.py
+# torch/version.py
 minifier_launcher.py
 aten/src/ATen/native/transformers/hip/flash_attn/ck/fmha_fwd_d*
 aten/src/ATen/native/transformers/hip/flash_attn/ck/fmha_bwd_d*
@@ -206,9 +207,9 @@ docs/source/scripts/lr_scheduler_images/
 *.lib
 
 # Compiled protocol buffers
-*.pb.h
-*.pb.cc
-*_pb2.py
+# *.pb.h
+# *.pb.cc
+# *_pb2.py
 
 # Compiled python
 *.pyc
@@ -240,7 +241,7 @@ docs/source/scripts/lr_scheduler_images/
 ## Caffe2
 
 # build, distribute, and bins (+ python proto bindings)
-build/
+# build/
 # Allow tools/build/ for build support.
 !tools/build/
 build_host_protoc
@@ -301,6 +302,7 @@ tools/bazel
 # Visual Studio Code files
 .vs
 /.vscode/*
+!/.vscode/c_cpp_properties.json
 !/.vscode/extensions.json
 !/.vscode/settings_recommended.json
 

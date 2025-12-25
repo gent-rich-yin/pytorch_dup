@@ -1,0 +1,2 @@
+/usr/bin/c++  -fvisibility-inlines-hidden -fvisibility=hidden -fvisibility-inlines-hidden -O3 -DNDEBUG  -rdynamic -Wl,--no-as-needed CMakeFiles/protoc.dir/__/src/google/protobuf/compiler/main.cc.o -o ../../../bin/protoc-3.13.0.0  -Wl,-rpath,:::::::::::::: ../../../lib/libprotoc.a ../../../lib/libprotobuf.a
+/home/user/anaconda3/lib/python3.13/site-packages/cmake/data/bin/cmake -E __run_co_compile --lwyu="ldd;-u;-r" --source=../../../bin/protoc-3.13.0.0

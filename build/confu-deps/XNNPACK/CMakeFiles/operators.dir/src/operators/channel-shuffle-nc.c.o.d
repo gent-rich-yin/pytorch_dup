@@ -1,0 +1,55 @@
+confu-deps/XNNPACK/CMakeFiles/operators.dir/src/operators/channel-shuffle-nc.c.o: \
+ /home/user/pytorch/third_party/XNNPACK/src/operators/channel-shuffle-nc.c \
+ /usr/include/stdc-predef.h /usr/include/assert.h /usr/include/features.h \
+ /usr/include/features-time64.h \
+ /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+ /usr/include/x86_64-linux-gnu/bits/timesize.h \
+ /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+ /usr/include/x86_64-linux-gnu/bits/long-double.h \
+ /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+ /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/stddef.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/stdint.h /usr/include/stdint.h \
+ /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+ /usr/include/x86_64-linux-gnu/bits/types.h \
+ /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+ /usr/include/x86_64-linux-gnu/bits/time64.h \
+ /usr/include/x86_64-linux-gnu/bits/wchar.h \
+ /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+ /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h /usr/include/stdlib.h \
+ /usr/include/x86_64-linux-gnu/bits/floatn.h \
+ /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+ /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h \
+ /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+ /usr/include/x86_64-linux-gnu/bits/stdlib.h \
+ /home/user/pytorch/third_party/XNNPACK/include/xnnpack.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/stdbool.h \
+ /home/user/pytorch/third_party/pthreadpool/include/pthreadpool.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/allocator.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/limits.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/syslimits.h \
+ /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+ /usr/include/linux/limits.h \
+ /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+ /usr/include/x86_64-linux-gnu/bits/pthread_stack_min.h \
+ /usr/include/x86_64-linux-gnu/bits/posix2_lim.h /usr/include/string.h \
+ /usr/include/x86_64-linux-gnu/bits/string_fortified.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/common.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/params.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/compute.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/math.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/fp16.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/microfnptr.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/microparams.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/config-types.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/hardware-config.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/config.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/log.h \
+ /usr/include/inttypes.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/stdarg.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/operator-type.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/operator-type-defs.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/operator.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/microkernel-type.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/microkernel-type-defs.h

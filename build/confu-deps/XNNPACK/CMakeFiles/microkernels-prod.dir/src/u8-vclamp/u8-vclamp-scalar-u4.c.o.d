@@ -1,0 +1,66 @@
+confu-deps/XNNPACK/CMakeFiles/microkernels-prod.dir/src/u8-vclamp/u8-vclamp-scalar-u4.c.o: \
+ /home/user/pytorch/third_party/XNNPACK/src/u8-vclamp/u8-vclamp-scalar-u4.c \
+ /usr/include/stdc-predef.h /usr/include/assert.h /usr/include/features.h \
+ /usr/include/features-time64.h \
+ /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+ /usr/include/x86_64-linux-gnu/bits/timesize.h \
+ /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+ /usr/include/x86_64-linux-gnu/bits/long-double.h \
+ /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+ /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/stddef.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/stdint.h /usr/include/stdint.h \
+ /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+ /usr/include/x86_64-linux-gnu/bits/types.h \
+ /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+ /usr/include/x86_64-linux-gnu/bits/time64.h \
+ /usr/include/x86_64-linux-gnu/bits/wchar.h \
+ /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+ /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/common.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/math.h \
+ /usr/lib/gcc/x86_64-linux-gnu/12/include/stdbool.h /usr/include/string.h \
+ /usr/include/x86_64-linux-gnu/bits/string_fortified.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/fp16.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/microparams.h \
+ /home/user/pytorch/third_party/XNNPACK/include/xnnpack.h \
+ /home/user/pytorch/third_party/pthreadpool/include/pthreadpool.h \
+ /home/user/pytorch/third_party/XNNPACK/src/xnnpack/vunary.h \
+ /home/user/pytorch/third_party/XNNPACK/src/s8-vclamp/s8-vclamp.h \
+ /home/user/pytorch/third_party/XNNPACK/src/u8-vclamp/u8-vclamp.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vabs/f16-vabs.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vclamp/f16-vclamp.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-velu/f16-velu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vhswish/f16-vhswish.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vlrelu/f16-vlrelu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vneg/f16-vneg.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vrnd/f16-vrndd.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vrnd/f16-vrndne.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vrnd/f16-vrndu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vrnd/f16-vrndz.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vrsqrt/f16-vrsqrt.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vsigmoid/f16-vsigmoid.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vsqr/f16-vsqr.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vsqrt/f16-vsqrt.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f16-vtanh/f16-vtanh.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vabs/f32-vabs.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vclamp/f32-vclamp.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-velu/f32-velu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vexp/f32-vexp.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vgelu/f32-vgelu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vhswish/f32-vhswish.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vlog/f32-vlog.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vlrelu/f32-vlrelu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vneg/f32-vneg.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vrelu/f32-vrelu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vrnd/f32-vrndd.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vrnd/f32-vrndne.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vrnd/f32-vrndu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vrnd/f32-vrndz.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vrsqrt/f32-vrsqrt.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vsigmoid/f32-vsigmoid.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vsqr/f32-vsqr.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vsqrt/f32-vsqrt.h \
+ /home/user/pytorch/third_party/XNNPACK/src/f32-vtanh/f32-vtanh.h \
+ /home/user/pytorch/third_party/XNNPACK/src/qs8-vlrelu/qs8-vlrelu.h \
+ /home/user/pytorch/third_party/XNNPACK/src/qu8-vlrelu/qu8-vlrelu.h

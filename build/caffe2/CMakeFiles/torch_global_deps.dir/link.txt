@@ -1,0 +1,2 @@
+/usr/bin/cc -fPIC  -DNDEBUG -O3 -DNDEBUG -DNDEBUG -shared  -Wl,--no-as-needed -rdynamic -Wl,--no-as-needed -Wl,-soname,libtorch_global_deps.so -o ../lib/libtorch_global_deps.so CMakeFiles/torch_global_deps.dir/__/torch/csrc/empty.c.o  -Wl,-rpath,:::::::
+/home/user/anaconda3/lib/python3.13/site-packages/cmake/data/bin/cmake -E __run_co_compile --lwyu="ldd;-u;-r" --source=../lib/libtorch_global_deps.so

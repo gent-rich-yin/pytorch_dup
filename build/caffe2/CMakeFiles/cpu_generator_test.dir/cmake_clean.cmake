@@ -1,0 +1,11 @@
+file(REMOVE_RECURSE
+  "../bin/cpu_generator_test"
+  "../bin/cpu_generator_test.pdb"
+  "CMakeFiles/cpu_generator_test.dir/__/aten/src/ATen/test/cpu_generator_test.cpp.o"
+  "CMakeFiles/cpu_generator_test.dir/__/aten/src/ATen/test/cpu_generator_test.cpp.o.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/cpu_generator_test.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

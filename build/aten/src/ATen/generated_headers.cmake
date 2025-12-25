@@ -1,0 +1,23 @@
+set(
+generated_headers
+    "/home/user/pytorch_dup/build/aten/src/ATen/CPUFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CPUFunctions_inl.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CompositeExplicitAutogradFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CompositeExplicitAutogradFunctions_inl.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CompositeExplicitAutogradNonFunctionalFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CompositeExplicitAutogradNonFunctionalFunctions_inl.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CompositeImplicitAutogradFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CompositeImplicitAutogradFunctions_inl.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CompositeImplicitAutogradNestedTensorFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/CompositeImplicitAutogradNestedTensorFunctions_inl.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/Functions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/MetaFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/MetaFunctions_inl.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/MethodOperators.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/NativeFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/NativeMetaFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/Operators.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/RedispatchFunctions.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/RegistrationDeclarations.h"
+    "/home/user/pytorch_dup/build/aten/src/ATen/VmapGeneratedPlumbing.h"
+)
